@@ -26,7 +26,7 @@ I wanted a project that tested judgment: what it's actually like to make decisio
 
 ## Framework reference
 
-[NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final)
+[NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 
 ## Author
 
